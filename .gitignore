@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local only
+gx_profile.ps1
+*.json
+__pycache__/
+.env
